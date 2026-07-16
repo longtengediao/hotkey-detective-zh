@@ -1,0 +1,27 @@
+# Build output directories
+/build-x64/
+/build-x86/
+/out/
+/dist/
+/cmake-build-*
+
+# Visual Studio
+.vs/
+*.aps
+*.user
+*.suo
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Resource compiler temp files
+RCa*
+*.tlog
+
+# Release packaging
+/HotkeyDetective-*.zip
+/release-staging/
+
+
+/docs/WORKFLOW.md
